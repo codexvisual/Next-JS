@@ -390,3 +390,20 @@ Next.js হলো modern React ecosystem-এর সবচেয়ে powerful fram
 ---
 
 ⭐ If this Next.js guide helps you, give it a star on GitHub Next-JS
+
+---
+
+## Installation
+
+### Prerequisites
+- [Git](https://git-scm.com/)
+- The appropriate runtime/toolchain for this project
+
+### Steps
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/codexvisual/Next-JS.git
+   cd Next-JS
+   ```
+2. Follow the project-specific setup (dependencies, environment variables, database, etc.).
+3. Build and run the project using its standard commands.
